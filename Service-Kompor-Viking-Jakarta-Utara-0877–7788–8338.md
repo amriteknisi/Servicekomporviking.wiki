@@ -1,6 +1,6 @@
-Service Kompor Viking Jakarta Barat 0877-7788-8338. Service Center Resmi VIKING Melayani Jasa Service Kompor Gas Viking ,Service Oven Viking Daerah Jakarta Barat dan sekitarnya.
+Service Kompor Viking Jakarta Utara 0877-7788-8338. Service Center Resmi VIKING Melayani Jasa Service Kompor Gas Viking ,Service Oven Viking Daerah Jakarta Utara dan sekitarnya.
 
-Service Kompor Viking Jakarta Barat 087777888338. Layanan Yang Di Berikan Adalah Layanan Untuk Membantu Mengatasi Masalah / Kerusakan Pada Kompor Gas Para Customer Yang Meminta Akan Jasa Layanan Service Kompor Viking Yang Di Kerjakan Langsung Di Tempat Tinggal Customer Sendiri.
+Service Kompor Viking Jakarta Utara 087777888338. Layanan Yang Di Berikan Adalah Layanan Untuk Membantu Mengatasi Masalah / Kerusakan Pada Kompor Gas Para Customer Yang Meminta Akan Jasa Layanan Service Kompor Viking Yang Di Kerjakan Langsung Di Tempat Tinggal Customer Sendiri.
 
 > Pelayanan Service ( BERGARANSI ) ini telah disetujui dan dipercayakan kepada penyedia jasa yang akan mendatangkan seseorang teknisi-teknisi HANDAL dalam bekerja serta TELITI untuk proses service nya serta mempunyai PENGALAMAN dalam bidang technik kompor gas dan product VIKING.
 
